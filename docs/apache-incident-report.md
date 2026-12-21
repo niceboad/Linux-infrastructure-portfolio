@@ -27,7 +27,7 @@ sudo systemctl stop httpd
 
 ## 4. 障害の確認
 
-HTTP接続を確認した。
+Apache停止後にHTTP接続を試行し、接続できないことを確認した。
 
 実行コマンド：
 
